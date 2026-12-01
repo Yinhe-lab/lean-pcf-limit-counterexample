@@ -1,0 +1,42 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Continuants.lean SHA256 F4EC6F01966B2B692FBD0D07C475AF09C81E2B51C082BE1660B3D5C857551128
+'Continuants.endpoint_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+LeibnizGauge.lean SHA256 BEE662B17A86EE851096D1DF4796890667EA7F078602528302134DA94AA263F0
+'LeibnizPCF.gauge_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeibnizPCF.U_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeibnizPCF.U_det_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Leibniz.lean SHA256 2F32B4A15FCCB6B2CD3C08319B4208B002BE14DEB98186A4CB96B74EFFFC6E75
+'EndpointTransfer.tendsto_grouped_leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointTransfer.irrational_grouped_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+LeibnizEndpoints.lean SHA256 8EB44DE428402C4C18A38D6702D9B50AB5CA790FA655A0CF1C50ED4C867225F3
+'LeibnizPCF.limitA_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeibnizPCF.limitB_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeibnizPCF.no_rat_mobius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeibnizPCF.no_rat_mobius_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+IrrationalPair.lean SHA256 544A29F668F52A920461ABAB5601369FB07FECCB7944765B3A4E754187143891
+'LeibnizPCF.irrational_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Parabolic.lean SHA256 F185D647AE66EE09E7EA26FA7447475DAB7E9B43D26BA73ECE3371C3949DEE31
+'Parabolic.specified_witness_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+ManuscriptPair.lean SHA256 231D62962386D5EDC0EC7E453854C5D8446F0F7CC247A472382AAF10A0B428E3
+'ManuscriptPair.cleared_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ManuscriptPair.det_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ManuscriptPair.positive_m_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ManuscriptPair.normalized_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ManuscriptPair.normalized_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+CrossRatio.lean SHA256 6A5A9FC48BFE9A47FCE37ED3A4E8ED8B9EABD0EE7AA963333A8D2CBE96B3991E
+'EndpointTransfer.four_point_homogeneous' depends on axioms: [propext, Quot.sound]
+'EndpointTransfer.four_point_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointTransfer.transfer_of_weighted_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointTransfer.transfer_of_finite_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointTransfer.transfer_of_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointTransfer.transfer_of_superpolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointTransfer.transfer_of_either_superpolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+EndpointTransferAudit.lean SHA256 125BBC3E14F72A5506CFC292F015BA4F6E50D983127E8E1E7F0D5727CE1AFF2F
+'LeibnizPCF.irrational_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parabolic.specified_witness_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointTransfer.four_point_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EndpointTransfer.transfer_of_either_superpolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ManuscriptPair.normalized_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ManuscriptPair.normalized_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+All nine Lean sources compiled.

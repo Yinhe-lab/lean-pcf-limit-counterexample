@@ -1,0 +1,6 @@
+* text=auto
+# Preserve the byte-level hashes recorded in verification.log.
+*.lean -text diff
+verification.log -text diff
+lakefile.toml -text diff
+lean-toolchain -text diff
